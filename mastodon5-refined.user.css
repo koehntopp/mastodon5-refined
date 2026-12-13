@@ -306,6 +306,18 @@ body.app-body {
   margin-bottom: 6px;
 }
 
+/* Open search field: span the full row above the icons (it lives inside the mini-nav,
+   so without this it gets squeezed into one third-width grid cell) */
+.app-body nav[class*="_feat_navigation_panel__root"][data-mode="static"] > header:has(> [class*="_feat_navigation_panel_mini_nav__root"] > ul) [class*="_feat_navigation_panel_mini_nav__root"] > div {
+  grid-column: 1 / -1;
+  order: 0;
+  margin-bottom: 6px;
+}
+
+.app-body nav[class*="_feat_navigation_panel__root"][data-mode="static"] > header:has(> [class*="_feat_navigation_panel_mini_nav__root"] > ul) [class*="_feat_navigation_panel_mini_nav__root"] > div > form.search {
+  width: 100%;
+}
+
 .app-body nav[class*="_feat_navigation_panel__root"][data-mode="static"] > header:has(> [class*="_feat_navigation_panel_mini_nav__root"] > ul) [class*="_feat_navigation_panel_mini_nav__list"] > li > :is(a, button) {
   justify-content: center;
   width: 100%;
